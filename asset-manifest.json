@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/add_user/static/css/main.a64ced29.css",
+    "main.js": "/add_user/static/js/main.cd141024.js",
+    "index.html": "/add_user/index.html",
+    "main.a64ced29.css.map": "/add_user/static/css/main.a64ced29.css.map",
+    "main.cd141024.js.map": "/add_user/static/js/main.cd141024.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a64ced29.css",
+    "static/js/main.cd141024.js"
+  ]
+}
